@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# boxseat-tab — add a "Watch" tab running Boxseat to a tmux session you already use.
+#   boxseat-tab                 add it to the current session (or the most recent one)
+#   boxseat-tab -t SESSION      add it to SESSION
+#   boxseat-tab -k F8           also bind a key that jumps to it (default F8; "none" for no key)
+# Running it again only switches to the tab: it never makes a second one.
+set -u
+target="" key="F8"
+while [ $# -gt 0 ]; do
+  case "$1" in
+    -t) target=$2; shift 2 ;;
+    -k) key=$2; shift 2 ;;
+    -h|--help) sed -n '2,6p' "$0"; exit 0 ;;
+    *) echo "unknown option: $1" >&2; exit 2 ;;
+  esac
+done
+command -v boxseat >/dev/null || { echo "boxseat is not installed: pipx install boxseat" >&2; exit 1; }
+[ -n "$target" ] || target=$(tmux display-message -p '#{session_name}' 2>/dev/null) || true
+[ -n "$target" ] || { echo "no tmux session found: start tmux first, or pass -t SESSION" >&2; exit 1; }
+
+wid=$(tmux list-windows -t "$target" -F '#{window_id} #{@boxseat}' | awk '$2 == 1 { print $1; exit }')
+if [ -z "$wid" ]; then
+  # The loop brings Boxseat back if it is closed with q, so the tab never turns into a dead pane.
+  wid=$(tmux new-window -d -t "$target" -n Watch -P -F '#{window_id}' \
+        "bash -c 'while true; do boxseat; sleep 2; done'")
+  tmux set-option -w -t "$wid" @boxseat 1
+  tmux set-option -w -t "$wid" automatic-rename off
+  tmux set-option -w -t "$wid" pane-border-status top
+  tmux set-option -w -t "$wid" pane-border-format "  󰈈  Boxseat · what the agents are doing  "
+fi
+if [ "$key" != none ]; then
+  tmux bind-key -n "$key" if-shell -F "#{==:#{session_name},$target}" "select-window -t $wid" "send-keys $key"
+fi
+[ -n "${TMUX:-}" ] && tmux select-window -t "$wid"
+echo "Boxseat is in tab \"Watch\" of session $target${key:+ (key: $key)}."

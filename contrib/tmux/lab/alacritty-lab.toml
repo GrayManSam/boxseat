@@ -1,0 +1,19 @@
+# Optional: a calm, easy-to-read terminal window for the lab (Alacritty).
+# Atkinson Hyperlegible Mono (Braille Institute, SIL OFL) with extra line spacing and a steady cursor.
+# Icons need a Nerd Font installed as a fallback (for example JetBrainsMono Nerd Font).
+[window]
+title = "Lab"
+padding = { x = 14, y = 10 }
+
+[font]
+normal = { family = "Atkinson Hyperlegible Mono", style = "Regular" }
+bold   = { family = "Atkinson Hyperlegible Mono", style = "Bold" }
+size   = 13.5
+offset = { x = 0, y = 5 }
+
+[cursor]
+style = { shape = "Block", blinking = "Off" }
+
+[colors.primary]
+background = "#1b1d2a"
+foreground = "#c9cbe0"

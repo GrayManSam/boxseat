@@ -1,0 +1,76 @@
+#!/usr/bin/env bash
+# boxseat-lab — a calm tmux workspace in fixed tabs that always look the same:
+#   F5 Home     your shell
+#   F6 Servers  one pane per SSH host (each reconnects on its own)
+#   F7 Watch    Boxseat: every step your AI agents take, in plain words
+# Hosts come from ~/.config/boxseat-lab/hosts: one SSH alias from ~/.ssh/config per line.
+# Running it again attaches, and puts back any tab or pane that was closed.
+set -u
+S=${BOXSEAT_LAB_SESSION:-lab}
+HERE=$(cd "$(dirname "$(readlink -f "$0")")" && pwd)
+HOSTS_FILE=${XDG_CONFIG_HOME:-$HOME/.config}/boxseat-lab/hosts
+mapfile -t HOSTS < <(grep -vE '^\s*(#|$)' "$HOSTS_FILE" 2>/dev/null | awk '{print $1}')
+t() { tmux "$@"; }
+
+# ── Tabs ──────────────────────────────────────────────────────────────────────────────────────
+has_win() { t list-windows -t "$S" -F '#{@win}' 2>/dev/null | grep -qx "$1"; }
+win_id() { t list-windows -t "$S" -F '#{window_id} #{@win}' | awk -v w="$1" '$2 == w { print $1; exit }'; }
+pane_for() { t list-panes -s -t "$S" -F '#{pane_id} #{@label}' 2>/dev/null | awk -v l="$1" '$2 == l { print $1; exit }'; }
+label() { t set-option -p -t "$1" @label "$2"; t set-option -p -t "$1" @title "$3"; }
+
+if ! t has-session -t "$S" 2>/dev/null; then
+  t new-session -d -s "$S" -n Home -c "$HOME" -x 200 -y 50
+  t set-option -w -t "$S" @win home
+  label "$(t display-message -p -t "$S" '#{pane_id}')" shell "󰌢  This computer"
+fi
+if [ "${#HOSTS[@]}" -gt 0 ]; then
+  for h in "${HOSTS[@]}"; do
+    [ -n "$(pane_for "ssh:$h")" ] && continue
+    if has_win servers; then id=$(t split-window -d -t "$(win_id servers)" -P -F '#{pane_id}' "$HERE/lab-ssh $h")
+    else id=$(t new-window -d -t "$S" -n Servers -P -F '#{pane_id}' "$HERE/lab-ssh $h"); t set-option -w -t "$(t display -p -t "$id" '#{window_id}')" @win servers; fi
+    label "$id" "ssh:$h" "󰒋  $h"; t set-option -p -t "$id" remain-on-exit on
+  done
+  t select-layout -t "$(win_id servers)" tiled >/dev/null
+fi
+if ! has_win watch; then
+  id=$(t new-window -d -t "$S" -n Watch -P -F '#{pane_id}' "bash -c 'while true; do boxseat; sleep 2; done'")
+  t set-option -w -t "$(t display -p -t "$id" '#{window_id}')" @win watch
+  label "$id" boxseat "󰈈  Boxseat · what the agents are doing"
+fi
+
+# ── Look: soft text, purple and blue accents, icons always with words ─────────────────────────
+FG="#c9cbe0"; DIM="#8b8fa8"; LINE="#3b3f52"; PURPLE="#9d7bff"; BLUE="#6ea8ff"; INK="#16161e"
+t set-option -t "$S" status-style "bg=#1b1d2a,fg=$FG"
+t set-option -t "$S" status-left ""
+t set-option -t "$S" status-right "#[fg=$DIM] F1 help  #[fg=$LINE]│#[fg=$FG]  %H:%M  "
+t set-option -t "$S" bell-action none
+t set-option -t "$S" visual-activity off
+n=5
+for w in home servers watch; do
+  wid=$(win_id "$w"); [ -n "$wid" ] || continue
+  t set-option -w -t "$wid" @key "F$n"; n=$((n + 1))
+  t set-option -w -t "$wid" automatic-rename off
+  t set-option -w -t "$wid" window-status-format "#[fg=$DIM]  #{@key}  #W  "
+  t set-option -w -t "$wid" window-status-current-format "#[fg=$INK,bg=$BLUE,bold]  #{@key}  #W  #[default]"
+  t set-option -w -t "$wid" window-status-separator ""
+  t set-option -w -t "$wid" pane-border-status top
+  t set-option -w -t "$wid" pane-border-lines heavy
+  t set-option -w -t "$wid" pane-border-style "fg=$LINE"
+  t set-option -w -t "$wid" pane-active-border-style "fg=$PURPLE"
+  t set-option -w -t "$wid" pane-border-format "#{?pane_active,#[fg=$INK#,bg=$PURPLE#,bold]  #{@title}  #[default],#[fg=$DIM]  #{@title}  }"
+  t set-option -w -t "$wid" window-style "fg=#9a9cb0"
+  t set-option -w -t "$wid" window-active-style "fg=#e4e4ef"
+done
+
+# ── Keys: few, and only inside this session; elsewhere they pass through ──────────────────────
+in_lab="#{==:#{session_name},$S}"
+for k in 5:home 6:servers 7:watch; do
+  wid=$(win_id "${k#*:}"); [ -n "$wid" ] || continue
+  t bind-key -n "F${k%%:*}" if-shell -F "$in_lab" "select-window -t $wid" "send-keys F${k%%:*}"
+done
+for d in Left:L Right:R Up:U Down:D; do t bind-key -n "M-${d%%:*}" if-shell -F "$in_lab" "select-pane -${d##*:}" "send-keys M-${d%%:*}"; done
+t bind-key -n M-z if-shell -F "$in_lab" "resize-pane -Z" "send-keys M-z"
+t bind-key -n F1 if-shell -F "$in_lab" "display-popup -E -w 60 -h 26 -T ' Help ' -S 'fg=$PURPLE' \"cat '$HERE/help.txt'; read -rsn1\"" "send-keys F1"
+
+[ "${BOXSEAT_LAB_NO_ATTACH:-}" = 1 ] && exit 0
+if [ -n "${TMUX:-}" ]; then exec tmux switch-client -t "$S"; else exec tmux attach -t "$S"; fi

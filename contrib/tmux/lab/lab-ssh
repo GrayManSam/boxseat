@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# lab-ssh HOST — the SSH loop in each Servers pane. It never closes on its own: after a disconnect it
+# reconnects with backoff (5 s doubling to 60 s, so a flapping link cannot hammer the server or trip an
+# intrusion-prevention system), or at once when you press Enter. Ctrl-C at the prompt does not close the pane.
+host=${1:?usage: lab-ssh HOST}
+trap '' INT
+delay=5
+while true; do
+  start=$SECONDS
+  ssh -o ServerAliveInterval=30 -o ServerAliveCountMax=4 "$host"
+  (( SECONDS - start > 60 )) && delay=5
+  printf '\n[%s] disconnected %s - reconnecting in %ss (Enter = now)\n' "$host" "$(date +%H:%M:%S)" "$delay"
+  read -r -t "$delay"; rc=$?
+  (( rc > 0 && rc <= 128 )) && sleep "$delay"
+  delay=$(( delay * 2 > 60 ? 60 : delay * 2 ))
+done

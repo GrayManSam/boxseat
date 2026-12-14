@@ -1,0 +1,23 @@
+
+   BOXSEAT LAB  ·  KEYS
+
+   ── Tabs ──────────────────────────────────────
+     F5        Home      your shell
+     F6        Servers   one pane per SSH host
+     F7        Watch     what the AI agents do
+     You can also click a tab name at the bottom.
+
+   ── Panes ─────────────────────────────────────
+     Alt + arrow keys    move to the next pane
+     Alt + z             make this pane fill the tab
+
+   ── In the Watch tab ──────────────────────────
+     tab   next session      d    details
+     ↑ ↓   scroll back       End  back to live
+     m     motion on/off     ?    Boxseat help
+
+   ── If something looks wrong ──────────────────
+     Run  boxseat-lab  again: it puts every tab
+     and pane back. Servers reconnect by themselves.
+
+                              press any key to close

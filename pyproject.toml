@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boxseat"
+version = "0.1.0"
+description = "Watch your AI coding agents work: a calm, readable live feed of every command, edit and browser step, for tmux or any terminal."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "GrayManSam" }]
+keywords = ["claude-code", "codex", "tmux", "tui", "ai-agents", "terminal", "observability"]
+classifiers = [
+  "Environment :: Console :: Curses",
+  "Intended Audience :: Developers",
+  "Operating System :: POSIX",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development",
+  "Topic :: Terminals",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/GrayManSam/boxseat"
+
+[project.scripts]
+boxseat = "boxseat.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

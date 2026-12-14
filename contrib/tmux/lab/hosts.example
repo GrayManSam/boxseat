@@ -1,0 +1,3 @@
+# One SSH alias per line (as in ~/.ssh/config). Copy to ~/.config/boxseat-lab/hosts
+web-1
+db-1

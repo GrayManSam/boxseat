@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="876" height="527" viewBox="0 0 876 527" role="img" aria-label="Boxseat showing a made-up Claude Code session: a request, the agent's notes, searches, reads, edits, tests, browser steps, a failed type check and a running step">
+<rect width="100%" height="100%" rx="12" fill="#1b1d2a"/>
+<circle cx="22" cy="17" r="5" fill="#ff7a90"/><circle cx="40" cy="17" r="5" fill="#ffa65c"/><circle cx="58" cy="17" r="5" fill="#7fd1a8"/>
+<text x="50%" y="21" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8b8fa8">boxseat --demo</text>
+<g font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" xml:space="preserve">
+<text x="43.2" y="48" fill="#e4e4ef" font-weight="700">Boxseat</text>
+<text x="127.2" y="48" fill="#8b8fa8">Claude Code</text>
+<text x="236.4" y="48" fill="#3b3f52">·</text>
+<text x="261.6" y="48" fill="#c9cbe0" font-weight="700">acme-web</text>
+<text x="345.6" y="48" fill="#3b3f52">·</text>
+<text x="370.8" y="48" fill="#9d7bff">2 running</text>
+<text x="816.0" y="48" fill="#c9cbe0">10:00</text>
+<text x="18.0" y="67" fill="#3b3f52">─</text>
+<text x="26.4" y="67" fill="#3b3f52">─</text>
+<text x="34.8" y="67" fill="#3b3f52">─</text>
+<text x="43.2" y="67" fill="#3b3f52">─</text>
+<text x="51.6" y="67" fill="#3b3f52">─</text>
+<text x="60.0" y="67" fill="#3b3f52">─</text>
+<text x="68.4" y="67" fill="#3b3f52">─</text>
+<text x="76.8" y="67" fill="#3b3f52">─</text>
+<text x="85.2" y="67" fill="#3b3f52">─</text>
+<text x="93.6" y="67" fill="#3b3f52">─</text>
+<text x="102.0" y="67" fill="#3b3f52">─</text>
+<text x="110.4" y="67" fill="#3b3f52">─</text>
+<text x="118.8" y="67" fill="#3b3f52">─</text>
+<text x="127.2" y="67" fill="#3b3f52">─</text>
+<text x="135.6" y="67" fill="#3b3f52">─</text>
+<text x="144.0" y="67" fill="#3b3f52">─</text>
+<text x="152.4" y="67" fill="#3b3f52">─</text>
+<text x="160.8" y="67" fill="#3b3f52">─</text>
+<text x="169.2" y="67" fill="#3b3f52">─</text>
+<text x="177.6" y="67" fill="#3b3f52">─</text>
+<text x="186.0" y="67" fill="#3b3f52">─</text>
+<text x="194.4" y="67" fill="#3b3f52">─</text>
+<text x="202.8" y="67" fill="#3b3f52">─</text>
+<text x="211.2" y="67" fill="#3b3f52">─</text>
+<text x="219.6" y="67" fill="#3b3f52">─</text>
+<text x="228.0" y="67" fill="#3b3f52">─</text>
+<text x="236.4" y="67" fill="#3b3f52">─</text>
+<text x="244.8" y="67" fill="#3b3f52">─</text>
+<text x="253.2" y="67" fill="#3b3f52">─</text>
+<text x="261.6" y="67" fill="#3b3f52">─</text>
+<text x="270.0" y="67" fill="#3b3f52">─</text>
+<text x="278.4" y="67" fill="#3b3f52">─</text>
+<text x="286.8" y="67" fill="#3b3f52">─</text>
+<text x="295.2" y="67" fill="#3b3f52">─</text>
+<text x="303.6" y="67" fill="#3b3f52">─</text>
+<text x="312.0" y="67" fill="#3b3f52">─</text>
+<text x="320.4" y="67" fill="#3b3f52">─</text>
+<text x="328.8" y="67" fill="#3b3f52">─</text>
+<text x="337.2" y="67" fill="#3b3f52">─</text>
+<text x="345.6" y="67" fill="#3b3f52">─</text>
+<text x="354.0" y="67" fill="#3b3f52">─</text>
+<text x="362.4" y="67" fill="#3b3f52">─</text>
+<text x="370.8" y="67" fill="#3b3f52">─</text>
+<text x="379.2" y="67" fill="#3b3f52">─</text>
+<text x="387.6" y="67" fill="#3b3f52">─</text>
+<text x="396.0" y="67" fill="#3b3f52">─</text>
+<text x="404.4" y="67" fill="#3b3f52">─</text>
+<text x="412.8" y="67" fill="#3b3f52">─</text>
+<text x="421.2" y="67" fill="#3b3f52">─</text>
+<text x="429.6" y="67" fill="#3b3f52">─</text>
+<text x="438.0" y="67" fill="#3b3f52">─</text>
+<text x="446.4" y="67" fill="#3b3f52">─</text>
+<text x="454.8" y="67" fill="#3b3f52">─</text>
+<text x="463.2" y="67" fill="#3b3f52">─</text>
+<text x="471.6" y="67" fill="#3b3f52">─</text>
+<text x="480.0" y="67" fill="#3b3f52">─</text>
+<text x="488.4" y="67" fill="#3b3f52">─</text>
+<text x="496.8" y="67" fill="#3b3f52">─</text>
+<text x="505.2" y="67" fill="#3b3f52">─</text>
+<text x="513.6" y="67" fill="#3b3f52">─</text>
+<text x="522.0" y="67" fill="#3b3f52">─</text>
+<text x="530.4" y="67" fill="#3b3f52">─</text>
+<text x="538.8" y="67" fill="#3b3f52">─</text>
+<text x="547.2" y="67" fill="#3b3f52">─</text>
+<text x="555.6" y="67" fill="#3b3f52">─</text>
+<text x="564.0" y="67" fill="#3b3f52">─</text>
+<text x="572.4" y="67" fill="#3b3f52">─</text>
+<text x="580.8" y="67" fill="#3b3f52">─</text>
+<text x="589.2" y="67" fill="#3b3f52">─</text>
+<text x="597.6" y="67" fill="#3b3f52">─</text>
+<text x="606.0" y="67" fill="#3b3f52">─</text>
+<text x="614.4" y="67" fill="#3b3f52">─</text>
+<text x="622.8" y="67" fill="#3b3f52">─</text>
+<text x="631.2" y="67" fill="#3b3f52">─</text>
+<text x="639.6" y="67" fill="#3b3f52">─</text>
+<text x="648.0" y="67" fill="#3b3f52">─</text>
+<text x="656.4" y="67" fill="#3b3f52">─</text>
+<text x="664.8" y="67" fill="#3b3f52">─</text>
+<text x="673.2" y="67" fill="#3b3f52">─</text>
+<text x="681.6" y="67" fill="#3b3f52">─</text>
+<text x="690.0" y="67" fill="#3b3f52">─</text>
+<text x="698.4" y="67" fill="#3b3f52">─</text>
+<text x="706.8" y="67" fill="#3b3f52">─</text>
+<text x="715.2" y="67" fill="#3b3f52">─</text>
+<text x="723.6" y="67" fill="#3b3f52">─</text>
+<text x="732.0" y="67" fill="#3b3f52">─</text>
+<text x="740.4" y="67" fill="#3b3f52">─</text>
+<text x="748.8" y="67" fill="#3b3f52">─</text>
+<text x="757.2" y="67" fill="#3b3f52">─</text>
+<text x="765.6" y="67" fill="#3b3f52">─</text>
+<text x="774.0" y="67" fill="#3b3f52">─</text>
+<text x="782.4" y="67" fill="#3b3f52">─</text>
+<text x="790.8" y="67" fill="#3b3f52">─</text>
+<text x="799.2" y="67" fill="#3b3f52">─</text>
+<text x="807.6" y="67" fill="#3b3f52">─</text>
+<text x="816.0" y="67" fill="#3b3f52">─</text>
+<text x="824.4" y="67" fill="#3b3f52">─</text>
+<text x="832.8" y="67" fill="#3b3f52">─</text>
+<text x="841.2" y="67" fill="#3b3f52">─</text>
+<text x="849.6" y="67" fill="#3b3f52">─</text>
+<text x="51.6" y="86" fill="#60647c">“</text>
+<text x="60.0" y="86" fill="#c9cbe0" font-style="italic">I&#x27;ll look at how the settings page is built first.</text>
+<text x="480.0" y="86" fill="#60647c">”</text>
+<text x="816.0" y="86" fill="#60647c">10:00</text>
+<text x="34.8" y="105" fill="#7fd1a8">✓</text>
+<text x="76.8" y="105" fill="#8b8fa8">search</text>
+<text x="152.4" y="105" fill="#c9cbe0">Search files for</text>
+<text x="295.2" y="105" fill="#c9cbe0">“</text>
+<text x="303.6" y="105" fill="#c9cbe0">ThemeProvider</text>
+<text x="412.8" y="105" fill="#c9cbe0">”</text>
+<text x="429.6" y="105" fill="#c9cbe0">in src</text>
+<text x="765.6" y="105" fill="#60647c">0.6s  10:00</text>
+<text x="34.8" y="124" fill="#7fd1a8">✓</text>
+<text x="76.8" y="124" fill="#8b8fa8">read</text>
+<text x="152.4" y="124" fill="#c9cbe0">Read src/settings/SettingsPage.tsx</text>
+<text x="765.6" y="124" fill="#60647c">0.4s  10:00</text>
+<text x="34.8" y="143" fill="#7fd1a8">✓</text>
+<text x="76.8" y="143" fill="#8b8fa8">read</text>
+<text x="152.4" y="143" fill="#c9cbe0">Read src/theme/tokens.ts</text>
+<text x="765.6" y="143" fill="#60647c">0.3s  10:00</text>
+<text x="51.6" y="162" fill="#60647c">“</text>
+<text x="60.0" y="162" fill="#c9cbe0" font-style="italic">The theme tokens already have a dark set. I&#x27;ll add a toggle that switches between them.</text>
+<text x="790.8" y="162" fill="#60647c">”</text>
+<text x="816.0" y="162" fill="#60647c">10:00</text>
+<text x="34.8" y="181" fill="#7fd1a8">✓</text>
+<text x="76.8" y="181" fill="#9d7bff">edit</text>
+<text x="152.4" y="181" fill="#c9cbe0">Edit src/settings/SettingsPage.tsx</text>
+<text x="765.6" y="181" fill="#60647c">0.5s  10:00</text>
+<text x="34.8" y="200" fill="#7fd1a8">✓</text>
+<text x="76.8" y="200" fill="#9d7bff">edit</text>
+<text x="152.4" y="200" fill="#c9cbe0">Write src/settings/ThemeToggle.tsx</text>
+<text x="765.6" y="200" fill="#60647c">0.4s  10:00</text>
+<text x="34.8" y="219" fill="#7fd1a8">✓</text>
+<text x="76.8" y="219" fill="#6ea8ff">run</text>
+<text x="152.4" y="219" fill="#c9cbe0">Run the unit tests</text>
+<text x="765.6" y="219" fill="#60647c">6.5s  10:00</text>
+<text x="34.8" y="238" fill="#9d7bff">◷</text>
+<text x="76.8" y="238" fill="#6ea8ff">run</text>
+<text x="152.4" y="238" fill="#c9cbe0">Start the dev server in the background</text>
+<text x="706.8" y="238" fill="#9d7bff">in background  11s</text>
+<text x="118.8" y="257" fill="#60647c">$ npm run dev -- --port 5173  (in the background)</text>
+<text x="34.8" y="276" fill="#7fd1a8">✓</text>
+<text x="76.8" y="276" fill="#6ea8ff">browser</text>
+<text x="152.4" y="276" fill="#c9cbe0">Browser: open localhost:5173/settings</text>
+<text x="765.6" y="276" fill="#60647c">1.4s  10:00</text>
+<text x="34.8" y="295" fill="#7fd1a8">✓</text>
+<text x="76.8" y="295" fill="#6ea8ff">browser</text>
+<text x="152.4" y="295" fill="#c9cbe0">Browser: click</text>
+<text x="765.6" y="295" fill="#60647c">0.6s  10:00</text>
+<text x="34.8" y="314" fill="#7fd1a8">✓</text>
+<text x="76.8" y="314" fill="#6ea8ff">browser</text>
+<text x="152.4" y="314" fill="#c9cbe0">Browser: look at the page</text>
+<text x="765.6" y="314" fill="#60647c">0.9s  10:00</text>
+<text x="51.6" y="333" fill="#60647c">“</text>
+<text x="60.0" y="333" fill="#c9cbe0" font-style="italic">The toggle works. The contrast of the muted text is too low in dark mode, fixing it.</text>
+<text x="765.6" y="333" fill="#60647c">”</text>
+<text x="816.0" y="333" fill="#60647c">10:00</text>
+<text x="34.8" y="352" fill="#7fd1a8">✓</text>
+<text x="76.8" y="352" fill="#9d7bff">edit</text>
+<text x="152.4" y="352" fill="#c9cbe0">Edit src/theme/tokens.ts</text>
+<text x="765.6" y="352" fill="#60647c">0.4s  10:00</text>
+<text x="34.8" y="371" fill="#ff7a90" font-weight="700">✗</text>
+<text x="76.8" y="371" fill="#6ea8ff">run</text>
+<text x="152.4" y="371" fill="#e4e4ef">Check types</text>
+<text x="748.8" y="371" fill="#ff7a90" font-weight="700">failed</text>
+<text x="816.0" y="371" fill="#60647c">10:00</text>
+<text x="118.8" y="390" fill="#60647c">$ npx tsc --noEmit</text>
+<text x="118.8" y="409" fill="#ff7a90">src/settings/ThemeToggle.tsx(14,7): error TS2322: Type &#x27;string&#x27; is not assignable to ty</text>
+<text x="849.6" y="409" fill="#ff7a90">…</text>
+<text x="34.8" y="428" fill="#7fd1a8">✓</text>
+<text x="76.8" y="428" fill="#9d7bff">edit</text>
+<text x="152.4" y="428" fill="#c9cbe0">Edit src/settings/ThemeToggle.tsx</text>
+<text x="765.6" y="428" fill="#60647c">0.3s  10:00</text>
+<text x="34.8" y="447" fill="#9a7eff" font-weight="700">⠦</text>
+<text x="76.8" y="447" fill="#6ea8ff">run</text>
+<text x="152.4" y="447" fill="#e4e4ef" font-weight="700">Check types</text>
+<text x="757.2" y="447" fill="#8069cb">█</text>
+<text x="765.6" y="447" fill="#8069cb">█</text>
+<text x="774.0" y="447" fill="#8069cb">█</text>
+<text x="782.4" y="447" fill="#8069cb">▉</text>
+<text x="841.2" y="447" fill="#e4e4ef">0s</text>
+<text x="118.8" y="466" fill="#60647c">$ npx tsc --noEmit</text>
+<text x="18.0" y="485" fill="#3b3f52">─</text>
+<text x="26.4" y="485" fill="#3b3f52">─</text>
+<text x="34.8" y="485" fill="#3b3f52">─</text>
+<text x="43.2" y="485" fill="#3b3f52">─</text>
+<text x="51.6" y="485" fill="#3b3f52">─</text>
+<text x="60.0" y="485" fill="#3b3f52">─</text>
+<text x="68.4" y="485" fill="#3b3f52">─</text>
+<text x="76.8" y="485" fill="#3b3f52">─</text>
+<text x="85.2" y="485" fill="#3b3f52">─</text>
+<text x="93.6" y="485" fill="#3b3f52">─</text>
+<text x="102.0" y="485" fill="#3b3f52">─</text>
+<text x="110.4" y="485" fill="#3b3f52">─</text>
+<text x="118.8" y="485" fill="#3b3f52">─</text>
+<text x="127.2" y="485" fill="#3b3f52">─</text>
+<text x="135.6" y="485" fill="#3b3f52">─</text>
+<text x="144.0" y="485" fill="#3b3f52">─</text>
+<text x="152.4" y="485" fill="#3b3f52">─</text>
+<text x="160.8" y="485" fill="#3b3f52">─</text>
+<text x="169.2" y="485" fill="#3b3f52">─</text>
+<text x="177.6" y="485" fill="#3b3f52">─</text>
+<text x="186.0" y="485" fill="#3b3f52">─</text>
+<text x="194.4" y="485" fill="#3b3f52">─</text>
+<text x="202.8" y="485" fill="#3b3f52">─</text>
+<text x="211.2" y="485" fill="#3b3f52">─</text>
+<text x="219.6" y="485" fill="#3b3f52">─</text>
+<text x="228.0" y="485" fill="#3b3f52">─</text>
+<text x="236.4" y="485" fill="#3b3f52">─</text>
+<text x="244.8" y="485" fill="#3b3f52">─</text>
+<text x="253.2" y="485" fill="#3b3f52">─</text>
+<text x="261.6" y="485" fill="#3b3f52">─</text>
+<text x="270.0" y="485" fill="#3b3f52">─</text>
+<text x="278.4" y="485" fill="#3b3f52">─</text>
+<text x="286.8" y="485" fill="#3b3f52">─</text>
+<text x="295.2" y="485" fill="#3b3f52">─</text>
+<text x="303.6" y="485" fill="#3b3f52">─</text>
+<text x="312.0" y="485" fill="#3b3f52">─</text>
+<text x="320.4" y="485" fill="#3b3f52">─</text>
+<text x="328.8" y="485" fill="#3b3f52">─</text>
+<text x="337.2" y="485" fill="#3b3f52">─</text>
+<text x="345.6" y="485" fill="#3b3f52">─</text>
+<text x="354.0" y="485" fill="#3b3f52">─</text>
+<text x="362.4" y="485" fill="#3b3f52">─</text>
+<text x="370.8" y="485" fill="#3b3f52">─</text>
+<text x="379.2" y="485" fill="#3b3f52">─</text>
+<text x="387.6" y="485" fill="#3b3f52">─</text>
+<text x="396.0" y="485" fill="#3b3f52">─</text>
+<text x="404.4" y="485" fill="#3b3f52">─</text>
+<text x="412.8" y="485" fill="#3b3f52">─</text>
+<text x="421.2" y="485" fill="#3b3f52">─</text>
+<text x="429.6" y="485" fill="#3b3f52">─</text>
+<text x="438.0" y="485" fill="#3b3f52">─</text>
+<text x="446.4" y="485" fill="#3b3f52">─</text>
+<text x="454.8" y="485" fill="#3b3f52">─</text>
+<text x="463.2" y="485" fill="#3b3f52">─</text>
+<text x="471.6" y="485" fill="#3b3f52">─</text>
+<text x="480.0" y="485" fill="#3b3f52">─</text>
+<text x="488.4" y="485" fill="#3b3f52">─</text>
+<text x="496.8" y="485" fill="#3b3f52">─</text>
+<text x="505.2" y="485" fill="#3b3f52">─</text>
+<text x="513.6" y="485" fill="#3b3f52">─</text>
+<text x="522.0" y="485" fill="#3b3f52">─</text>
+<text x="530.4" y="485" fill="#3b3f52">─</text>
+<text x="538.8" y="485" fill="#3b3f52">─</text>
+<text x="547.2" y="485" fill="#3b3f52">─</text>
+<text x="555.6" y="485" fill="#3b3f52">─</text>
+<text x="564.0" y="485" fill="#3b3f52">─</text>
+<text x="572.4" y="485" fill="#3b3f52">─</text>
+<text x="580.8" y="485" fill="#3b3f52">─</text>
+<text x="589.2" y="485" fill="#3b3f52">─</text>
+<text x="597.6" y="485" fill="#3b3f52">─</text>
+<text x="606.0" y="485" fill="#3b3f52">─</text>
+<text x="614.4" y="485" fill="#3b3f52">─</text>
+<text x="622.8" y="485" fill="#3b3f52">─</text>
+<text x="631.2" y="485" fill="#3b3f52">─</text>
+<text x="639.6" y="485" fill="#3b3f52">─</text>
+<text x="648.0" y="485" fill="#3b3f52">─</text>
+<text x="656.4" y="485" fill="#3b3f52">─</text>
+<text x="664.8" y="485" fill="#3b3f52">─</text>
+<text x="673.2" y="485" fill="#3b3f52">─</text>
+<text x="681.6" y="485" fill="#3b3f52">─</text>
+<text x="690.0" y="485" fill="#3b3f52">─</text>
+<text x="698.4" y="485" fill="#3b3f52">─</text>
+<text x="706.8" y="485" fill="#3b3f52">─</text>
+<text x="715.2" y="485" fill="#3b3f52">─</text>
+<text x="723.6" y="485" fill="#3b3f52">─</text>
+<text x="732.0" y="485" fill="#3b3f52">─</text>
+<text x="740.4" y="485" fill="#3b3f52">─</text>
+<text x="748.8" y="485" fill="#3b3f52">─</text>
+<text x="757.2" y="485" fill="#3b3f52">─</text>
+<text x="765.6" y="485" fill="#3b3f52">─</text>
+<text x="774.0" y="485" fill="#3b3f52">─</text>
+<text x="782.4" y="485" fill="#3b3f52">─</text>
+<text x="790.8" y="485" fill="#3b3f52">─</text>
+<text x="799.2" y="485" fill="#3b3f52">─</text>
+<text x="807.6" y="485" fill="#3b3f52">─</text>
+<text x="816.0" y="485" fill="#3b3f52">─</text>
+<text x="824.4" y="485" fill="#3b3f52">─</text>
+<text x="832.8" y="485" fill="#3b3f52">─</text>
+<text x="841.2" y="485" fill="#3b3f52">─</text>
+<text x="849.6" y="485" fill="#3b3f52">─</text>
+<text x="26.4" y="504" fill="#e4e4ef" font-weight="700">q</text>
+<text x="43.2" y="504" fill="#8b8fa8">quit</text>
+<text x="102.0" y="504" fill="#e4e4ef" font-weight="700">tab</text>
+<text x="135.6" y="504" fill="#8b8fa8">session</text>
+<text x="219.6" y="504" fill="#e4e4ef" font-weight="700">d</text>
+<text x="236.4" y="504" fill="#8b8fa8">details</text>
+<text x="320.4" y="504" fill="#e4e4ef" font-weight="700">↑</text>
+<text x="328.8" y="504" fill="#e4e4ef" font-weight="700">↓</text>
+<text x="345.6" y="504" fill="#8b8fa8">scroll</text>
+<text x="421.2" y="504" fill="#e4e4ef" font-weight="700">?</text>
+<text x="438.0" y="504" fill="#8b8fa8">help</text>
+</g></svg>
